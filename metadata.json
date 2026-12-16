@@ -1,0 +1,6 @@
+{
+  "name": "Promptify AI",
+  "description": "Upload Any Image. Discover Its Perfect Prompt. AI image-to-prompt analyzer generating detailed natural language prompts, structured JSON schemas, and tailored negative prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
